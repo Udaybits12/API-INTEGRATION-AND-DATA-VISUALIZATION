@@ -61,4 +61,4 @@ This project demonstrates how API integration and data visualization can be comb
 
 ## *OUTPUT*
 
-<img width="1493" height="700" alt="Image" src="https://github.com/user-attachments/assets/3b2957c0-8b9d-4ba8-8586-b05f631d4e12" />
+<img width="1493" height="615" alt="Image" src="https://github.com/user-attachments/assets/9d5d66d9-fbeb-4dcc-bc14-64da742d6945" />
